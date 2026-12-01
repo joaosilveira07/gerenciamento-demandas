@@ -29,6 +29,7 @@ form.addEventListener("submit", function (event) {
 
     const email = campoEmail.value.trim().toLowerCase();
     const senha = campoSenha.value;
+    const botao = document.getElementById("btn-entrar")
 
     let formValido = true;
 
@@ -56,9 +57,9 @@ form.addEventListener("submit", function (event) {
         formValido = false;
     }
 
-
-
+    // se o formulario for valido, envia pro back-end
     if (formValido){
+        botao.disabled = true;
         form.submit();
     }
 });
