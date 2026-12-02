@@ -157,6 +157,16 @@
     display: none;
 }
 
+#erroNome, #erroTipo, #erroPrioridade, #erroProjeto {
+    background-color: #ff9999;
+    color: #7e0e0e;
+
+    border-radius: 6px;
+    border-left: 4px solid #b42a2a;
+
+    padding: 10px 16px;
+}
+
 @media (max-width: 600px) {
     .card-form {
         padding: 20px;
