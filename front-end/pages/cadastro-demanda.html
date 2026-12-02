@@ -26,6 +26,7 @@
                     <label for="nome">Nome <span class="obrigatorio">*</span></label>
                     <input type="text" name="nome" id="nome" maxlength="100"
                            placeholder="Ex.: Corrigir erro no login">
+                    <div id="erroNome" class="oculto"></div>
                 </div>
 
                 <div class="campo">
@@ -38,20 +39,24 @@
                     <div class="campo">
                         <label for="tipo">Tipo <span class="obrigatorio">*</span></label>
                         <select name="tipo" id="tipo">
+                            <option value="">Selecione um tipo</option>
                             <option value="tarefa">Tarefa</option>
                             <option value="defeito">Defeito</option>
                             <option value="melhoria">Melhoria</option>
                         </select>
+                        <div id="erroTipo" class="oculto"></div>
                     </div>
 
                     <div class="campo">
                         <label for="prioridade">Prioridade <span class="obrigatorio">*</span></label>
                         <select name="prioridade" id="prioridade">
+                            <option value="">Selecione um prioridade</option>
                             <option value="baixa">Baixa</option>
                             <option value="media">Média</option>
                             <option value="alta">Alta</option>
                             <option value="critica">Crítica</option>
                         </select>
+                        <div id="erroPrioridade" class="oculto"></div>
                     </div>
                 </div>
 
@@ -59,14 +64,17 @@
                     <div class="campo">
                         <label for="projeto">Projeto <span class="obrigatorio">*</span></label>
                         <select name="projeto" id="projeto">
+                            <option value="">Selecione um projeto</option>
                             <option value="projeto1">Projeto 1</option>
                             <option value="projeto2">Projeto 2</option>
                         </select>
+                        <div id="erroProjeto" class="oculto"></div>
                     </div>
 
                     <div class="campo">
                         <label for="responsavel">Responsável</label>
                         <select name="responsavel" id="responsavel">
+                            <option value="">Selecione um funcionário</option>
                             <option value="funcionario1">Funcionário 1</option>
                             <option value="funcionario2">Funcionário 2</option>
                         </select>
@@ -82,7 +90,7 @@
 
                 <div class="acoes">
                     <button type="reset" class="botao botao-secundario">Limpar</button>
-                    <button type="submit" class="botao botao-primario">Cadastrar demanda</button>
+                    <button type="submit" class="botao botao-primario" id="btn-cadastrar">Cadastrar demanda</button>
                 </div>
             </form>
         </div>
