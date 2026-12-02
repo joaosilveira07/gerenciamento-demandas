@@ -74,4 +74,6 @@ form.addEventListener("submit", function(event) {
         botao.disabled = true;
         form.submit();
     }
+
+    // PARA ADICIONAR, VALIDAÇÃO DE CICLO DE VIDA DAS DEMANDAS
 });
