@@ -153,6 +153,10 @@
     background: #f3f4f6;
 }
 
+.oculto {
+    display: none;
+}
+
 @media (max-width: 600px) {
     .card-form {
         padding: 20px;
