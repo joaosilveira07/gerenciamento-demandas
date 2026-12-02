@@ -37,6 +37,7 @@ form.addEventListener("submit", function(event) {
     const tipo = campoTipo.value;
     const prioridade = campoPrioridade.value;
     const projeto = campoProjeto.value;
+    const botao = document.getElementById("btn-cadastrar");
 
     let formValido = true;
 
@@ -65,5 +66,11 @@ form.addEventListener("submit", function(event) {
     // validação projeto
     if (!projeto) {
         mostrarErro(erroTipo, "O tipo é obrigatório.");
+    }
+
+    // se o formulario for valido, envia pro back-end
+    if (formValido){
+        botao.disabled = true;
+        form.submit();
     }
 });

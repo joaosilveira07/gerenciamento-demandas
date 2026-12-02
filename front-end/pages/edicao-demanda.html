@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Editar Demanda</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../css/global.css">
+    <link rel="stylesheet" href="../css/edicao-demanda.css">
+    <script src="../js/edicao-demanda.js" defer></script>
+</head>
+<body>
+    <main class="main">
+        <div class="card-form">
+            <header class="cabecalho">
+                <h1>Editar uma demanda</h1>
+            </header>
+
+            <form id="form-cadastro" class="form" novalidate>
+                <div class="campo">
+                    <label for="nome">Nome</label>
+                    <input type="text" name="nome" id="nome" maxlength="100"
+                           placeholder="Ex.: Corrigir erro no login">
+                    <div id="erroNome" class="oculto"></div>
+                </div>
+
+                <div class="campo">
+                    <label for="descricao">Descrição</label>
+                    <textarea name="descricao" id="descricao" rows="4"
+                              placeholder="Descreva o que precisa ser feito e o resultado esperado"></textarea>
+                </div>
+
+                <div class="linha-dupla">
+                    <div class="campo">
+                        <label for="tipo">Tipo</label>
+                        <select name="tipo" id="tipo">
+                            <option value="">Selecione um tipo</option>
+                            <option value="tarefa">Tarefa</option>
+                            <option value="defeito">Defeito</option>
+                            <option value="melhoria">Melhoria</option>
+                        </select>
+                        <div id="erroTipo" class="oculto"></div>
+                    </div>
+
+                    <div class="campo">
+                        <label for="prioridade">Prioridade</label>
+                        <select name="prioridade" id="prioridade">
+                            <option value="">Selecione um prioridade</option>
+                            <option value="baixa">Baixa</option>
+                            <option value="media">Média</option>
+                            <option value="alta">Alta</option>
+                            <option value="critica">Crítica</option>
+                        </select>
+                        <div id="erroPrioridade" class="oculto"></div>
+                    </div>
+                </div>
+
+                <div class="linha-dupla">
+                    <div class="campo">
+                        <label for="projeto">Projeto</label>
+                        <select name="projeto" id="projeto">
+                            <option value="">Selecione um projeto</option>
+                            <option value="projeto1">Projeto 1</option>
+                            <option value="projeto2">Projeto 2</option>
+                        </select>
+                        <div id="erroProjeto" class="oculto"></div>
+                    </div>
+
+                    <div class="campo">
+                        <label for="responsavel">Responsável</label>
+                        <select name="responsavel" id="responsavel">
+                            <option value="">Selecione um funcionário</option>
+                            <option value="funcionario1">Funcionário 1</option>
+                            <option value="funcionario2">Funcionário 2</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="linha-dupla">
+                    <div class="campo">
+                        <label for="prazo">Prazo</label>
+                        <input type="date" name="prazo" id="prazo">
+                    </div>
+
+                    <div class="campo">
+                        <label for="status">Status</label>
+                        <select name="status" id="status">
+                            <option value="">Selecione um status</option>
+                            <option value="andamento">Em andamento</option>
+                            <option value="revisao">Em revisão</option>
+                            <option value="concluida">Concluída</option>
+                            <option value="cancelada">Cancelada</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="acoes">
+                    <button type="reset" class="botao botao-secundario">Limpar</button>
+                    <button type="submit" class="botao botao-primario" id="btn-editar">Editar</button>
+                </div>
+            </form>
+        </div>
+    </main>
+</body>
+</html>
