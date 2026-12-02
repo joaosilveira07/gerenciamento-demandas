@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Cadastrar Demanda</title>
+    <title>Editar Demanda</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -47,7 +47,7 @@
                     </div>
 
                     <div class="campo">
-                        <label for="prioridade">Prioridade<span class="obrigatorio">*</span></label>
+                        <label for="prioridade">Prioridade</label>
                         <select name="prioridade" id="prioridade">
                             <option value="">Selecione um prioridade</option>
                             <option value="baixa">Baixa</option>
@@ -85,11 +85,22 @@
                         <label for="prazo">Prazo</label>
                         <input type="date" name="prazo" id="prazo">
                     </div>
+
+                    <div class="campo">
+                        <label for="status">Status</label>
+                        <select name="status" id="status">
+                            <option value="">Selecione um status</option>
+                            <option value="andamento">Em andamento</option>
+                            <option value="revisao">Em revisão</option>
+                            <option value="concluida">Concluída</option>
+                            <option value="cancelada">Cancelada</option>
+                        </select>
+                    </div>
                 </div>
 
                 <div class="acoes">
                     <button type="reset" class="botao botao-secundario">Limpar</button>
-                    <button type="submit" class="botao botao-primario" id="btn-cadastrar">Editar</button>
+                    <button type="submit" class="botao botao-primario" id="btn-editar">Editar</button>
                 </div>
             </form>
         </div>
