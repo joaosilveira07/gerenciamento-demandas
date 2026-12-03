@@ -3,17 +3,20 @@ const campoNome = document.getElementById("nome");
 const campoTipo = document.getElementById("tipo");
 const campoPrioridade = document.getElementById("prioridade");
 const campoProjeto = document.getElementById("projeto");
+const campoStatus = document.getElementById("status");
 
 const erroNome = document.getElementById("erroNome");
 const erroTipo = document.getElementById("erroTipo");
 const erroPrioridade = document.getElementById("erroPrioridade");
 const erroProjeto = document.getElementById("erroProjeto");
+const erroStatus = document.getElementById("erroStatus");
 
 const camposErro = [
     erroNome,
     erroTipo,
     erroPrioridade,
-    erroProjeto
+    erroProjeto,
+    erroStatus
 ];
 
 // função que mostra o erro correspondente ao usuário
@@ -37,6 +40,7 @@ form.addEventListener("submit", function(event) {
     const tipo = campoTipo.value;
     const prioridade = campoPrioridade.value;
     const projeto = campoProjeto.value;
+    const status = campoStatus.value;
     
     const botao = document.getElementById(btn-editar);
 
@@ -57,16 +61,25 @@ form.addEventListener("submit", function(event) {
     // validação tipo
     if (!tipo) {
         mostrarErro(erroTipo, "O tipo é obrigatório.");
+        formValido = false;
     }
 
     // validação prioridade
     if (!prioridade) {
-        mostrarErro(erroTipo, "O tipo é obrigatório.");
+        mostrarErro(erroTipo, "A prioridade é obrigatória.");
+        formValido = false;
     }
 
     // validação projeto
     if (!projeto) {
-        mostrarErro(erroTipo, "O tipo é obrigatório.");
+        mostrarErro(erroTipo, "O projeto é obrigatório.");
+        formValido = false;
+    }
+
+    // validação status
+    if (!status){
+        mostrarErro(erroStatus, "O status é obrigatório.");
+        formValido = false;
     }
 
     // se o formulario for valido, envia pro back-end
