@@ -88,5 +88,4 @@ form.addEventListener("submit", function(event) {
         form.submit();
     }
 
-    // PARA ADICIONAR, VALIDAÇÃO DE CICLO DE VIDA DAS DEMANDAS
 });
