@@ -149,6 +149,16 @@
     background: #f3f4f6;
 }
 
+#erroNome, #erroTipo, #erroPrioridade, #erroProjeto, #erroStatus {
+    background-color: #ff9999;
+    color: #7e0e0e;
+
+    border-radius: 6px;
+    border-left: 4px solid #b42a2a;
+
+    padding: 10px 16px;
+}
+
 .oculto {
     display: none;
 }
