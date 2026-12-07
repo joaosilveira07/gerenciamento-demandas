@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detalhes da Demanda</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../css/global.css">
+    <link rel="stylesheet" href="../css/detalhes-demanda.css">
+</head>
+<body>
+    <main class="main">
+
+        <aside class="lateral">
+            <div>
+                <header class="logo">
+                    <a href="dashboard.html">
+                        <span class="logo-icone">GD</span>
+                        Gerenciamento de Demandas
+                    </a>
+                </header>
+
+                <nav>
+                    <ul class="menu">
+                        <li><a href="dashboard.html">Dashboard</a></li>
+                        <li><a href="listagem-demanda.html" class="ativo">Demandas</a></li>
+                        <li><a href="cadastro-demanda.html">Nova demanda</a></li>
+                    </ul>
+                </nav>
+            </div>
+
+            <footer class="lateral-rodape">
+                © 2026 Gerenciamento de Demandas
+            </footer>
+        </aside>
+
+        <section class="conteudo">
+            <a href="listagem-demanda.html" class="link voltar">← Voltar para demandas</a>
+
+            <header class="topo">
+                <div>
+                    <span class="codigo">#DEM-0012</span>
+                    <h1>Corrigir erro no login</h1>
+                    <div class="etiquetas">
+                        <span class="status status-andamento">Em andamento</span>
+                        <span class="tag prioridade-critica">Prioridade crítica</span>
+                    </div>
+                </div>
+
+                <div class="acoes">
+                    <button type="button" class="botao botao-perigo" id="btn-excluir">Excluir</button>
+                    <a href="edicao-demanda.html" class="botao botao-primario">Editar demanda</a>
+                </div>
+            </header>
+
+            <div class="grade">
+                <div class="coluna-principal">
+                    <section class="card">
+                        <h2>Descrição</h2>
+                        <p class="descricao">
+                            Usuários relatam que, ao digitar a senha correta, a página de login
+                            recarrega sem entrar no sistema. O erro acontece principalmente no
+                            navegador Firefox. O resultado esperado é que o login funcione em todos
+                            os navegadores suportados.
+                        </p>
+                    </section>
+
+                    <section class="card">
+                        <h2>Histórico</h2>
+                        <ol class="historico">
+                            <li class="historico-item">
+                                <span class="historico-ponto"></span>
+                                <div>
+                                    <p><strong>Funcionário 1</strong> alterou o status para <strong>Em andamento</strong></p>
+                                    <span class="historico-data">05/12/2026 às 14:32</span>
+                                </div>
+                            </li>
+                            <li class="historico-item">
+                                <span class="historico-ponto"></span>
+                                <div>
+                                    <p><strong>Funcionário 2</strong> definiu <strong>Funcionário 1</strong> como responsável</p>
+                                    <span class="historico-data">03/12/2026 às 09:10</span>
+                                </div>
+                            </li>
+                            <li class="historico-item">
+                                <span class="historico-ponto"></span>
+                                <div>
+                                    <p><strong>Funcionário 2</strong> criou a demanda</p>
+                                    <span class="historico-data">02/12/2026 às 16:45</span>
+                                </div>
+                            </li>
+                        </ol>
+                    </section>
+                </div>
+
+                <aside class="card">
+                    <h2>Informações</h2>
+                    <dl class="informacoes">
+                        <div class="info">
+                            <dt>Tipo</dt>
+                            <dd>Defeito</dd>
+                        </div>
+                        <div class="info">
+                            <dt>Projeto</dt>
+                            <dd>Projeto 1</dd>
+                        </div>
+                        <div class="info">
+                            <dt>Responsável</dt>
+                            <dd>Funcionário 1</dd>
+                        </div>
+                        <div class="info">
+                            <dt>Prazo</dt>
+                            <dd>10/12/2026 <span class="prazo-aviso">em 4 dias</span></dd>
+                        </div>
+                        <div class="info">
+                            <dt>Criada em</dt>
+                            <dd>02/12/2026</dd>
+                        </div>
+                        <div class="info">
+                            <dt>Última atualização</dt>
+                            <dd>05/12/2026</dd>
+                        </div>
+                    </dl>
+                </aside>
+            </div>
+        </section>
+
+    </main>
+</body>
+</html>
