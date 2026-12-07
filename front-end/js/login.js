@@ -16,6 +16,7 @@ function mostrarErro(elemento, mensagem){
     elemento.classList.remove("oculto");
     elemento.innerText = mensagem;
 }
+
 // função que limpa o erro, é utilizada toda vez que o usuário aperta em submit
 function limparErro(){
     camposErro.forEach(function(campo){
