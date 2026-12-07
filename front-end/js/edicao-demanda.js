@@ -42,7 +42,7 @@ form.addEventListener("submit", function(event) {
     const projeto = campoProjeto.value;
     const status = campoStatus.value;
     
-    const botao = document.getElementById(btn-editar);
+    const botao = document.getElementById("btn-editar");
 
     let formValido = true;
 

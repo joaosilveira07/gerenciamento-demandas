@@ -18,7 +18,7 @@
         <aside class="lateral">
             <div>
                 <header class="logo">
-                    <a href="dashboard.html">
+                    <a href="../pages/dashboard.html">
                         <span class="logo-icone">GD</span>
                         Gerenciamento de Demandas
                     </a>
@@ -26,16 +26,12 @@
 
                 <nav>
                     <ul class="menu">
-                        <li><a href="dashboard.html">Dashboard</a></li>
-                        <li><a href="listagem-demanda.html" class="ativo">Demandas</a></li>
-                        <li><a href="cadastro-demanda.html">Nova demanda</a></li>
+                        <li><a href="../pages/dashboard.html">Dashboard</a></li>
+                        <li><a href="../pages/listagem-demanda.html" class="ativo">Demandas</a></li>
+                        <li><a href="../pages/cadastro-demanda.html">Nova demanda</a></li>
                     </ul>
                 </nav>
             </div>
-
-            <footer class="lateral-rodape">
-                © 2026 Gerenciamento de Demandas
-            </footer>
         </aside>
 
         <section class="conteudo">
@@ -51,6 +47,7 @@
                 <div class="campo campo-busca">
                     <label for="busca">Buscar</label>
                     <input type="search" name="busca" id="busca" placeholder="Buscar pelo nome da demanda">
+                    <div id="erroBusca" class="oculto"></div>
                 </div>
 
                 <div class="campo">

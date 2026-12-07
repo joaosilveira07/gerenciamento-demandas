@@ -345,6 +345,17 @@
     display: none;
 }
 
+#erroBusca {
+    background-color: #ff9999;
+    color: #7e0e0e;
+
+    border-radius: 6px;
+    border-left: 4px solid #b42a2a;
+
+    padding: 10px 16px;
+    font-size: 14px;
+}
+
 /* ===== Responsivo ===== */
 
 @media (max-width: 900px) {
