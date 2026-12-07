@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../css/global.css">
+    <link rel="stylesheet" href="../css/dashboard.css">
+    <script src="../js/dashboard.js" defer></script>
+</head>
+<body>
+    <main class="main">
+
+        <aside class="lateral">
+            <div>
+                <header class="logo">
+                    <a href="dashboard.html">
+                        <span class="logo-icone">GD</span>
+                        Gerenciamento de Demandas
+                    </a>
+                </header>
+
+                <nav>
+                    <ul class="menu">
+                        <li><a href="dashboard.html" class="ativo">Dashboard</a></li>
+                        <li><a href="listagem-demanda.html">Demandas</a></li>
+                        <li><a href="cadastro-demanda.html">Nova demanda</a></li>
+                    </ul>
+                </nav>
+            </div>
+
+        </aside>
+
+        <section class="conteudo">
+            <header class="topo">
+                <div>
+                    <h1>Olá, Funcionário 1!</h1>
+                    <p class="subtitulo">Aqui está o resumo das suas demandas hoje.</p>
+                </div>
+                <a href="cadastro-demanda.html" class="botao botao-primario">+ Nova demanda</a>
+            </header>
+
+            <div class="indicadores">
+                <article class="card indicador">
+                    <span class="indicador-titulo">Total de demandas</span>
+                    <strong class="indicador-valor">24</strong>
+                    <span class="indicador-detalhe">5 criadas esta semana</span>
+                </article>
+
+                <article class="card indicador">
+                    <span class="indicador-titulo">Em andamento</span>
+                    <strong class="indicador-valor">8</strong>
+                    <span class="indicador-detalhe">3 em revisão</span>
+                </article>
+
+                <article class="card indicador">
+                    <span class="indicador-titulo">Concluídas</span>
+                    <strong class="indicador-valor indicador-sucesso">12</strong>
+                    <span class="indicador-detalhe">50% do total</span>
+                </article>
+
+                <article class="card indicador">
+                    <span class="indicador-titulo">Atrasadas</span>
+                    <strong class="indicador-valor indicador-perigo">2</strong>
+                    <span class="indicador-detalhe">Prazo já vencido</span>
+                </article>
+            </div>
+
+            <div class="grade">
+                <section class="card">
+                    <header class="card-cabecalho">
+                        <h2>Demandas por status</h2>
+                    </header>
+
+                    <ul class="barras">
+                        <li class="barra">
+                            <div class="barra-topo">
+                                <span>Pendente</span>
+                                <span>2</span>
+                            </div>
+                            <div class="barra-trilho">
+                                <div class="barra-preenchida barra-pendente" style="width: 8%"></div>
+                            </div>
+                        </li>
+                        <li class="barra">
+                            <div class="barra-topo">
+                                <span>Em andamento</span>
+                                <span>5</span>
+                            </div>
+                            <div class="barra-trilho">
+                                <div class="barra-preenchida barra-andamento" style="width: 21%"></div>
+                            </div>
+                        </li>
+                        <li class="barra">
+                            <div class="barra-topo">
+                                <span>Em revisão</span>
+                                <span>3</span>
+                            </div>
+                            <div class="barra-trilho">
+                                <div class="barra-preenchida barra-revisao" style="width: 13%"></div>
+                            </div>
+                        </li>
+                        <li class="barra">
+                            <div class="barra-topo">
+                                <span>Concluída</span>
+                                <span>12</span>
+                            </div>
+                            <div class="barra-trilho">
+                                <div class="barra-preenchida barra-concluida" style="width: 50%"></div>
+                            </div>
+                        </li>
+                        <li class="barra">
+                            <div class="barra-topo">
+                                <span>Cancelada</span>
+                                <span>2</span>
+                            </div>
+                            <div class="barra-trilho">
+                                <div class="barra-preenchida barra-cancelada" style="width: 8%"></div>
+                            </div>
+                        </li>
+                    </ul>
+                </section>
+
+                <section class="card">
+                    <header class="card-cabecalho">
+                        <h2>Prazos próximos</h2>
+                        <a href="listagem-demanda.html" class="link">Ver todas</a>
+                    </header>
+
+                    <ul class="lista">
+                        <li class="lista-item">
+                            <div>
+                                <a href="detalhes-demanda.html" class="lista-nome">Corrigir erro no login</a>
+                                <span class="lista-info">Vence em 4 dias · 10/12/2026</span>
+                            </div>
+                            <span class="tag prioridade-critica">Crítica</span>
+                        </li>
+                        <li class="lista-item">
+                            <div>
+                                <a href="detalhes-demanda.html" class="lista-nome">Ajustar relatório financeiro</a>
+                                <span class="lista-info">Vence em 9 dias · 15/12/2026</span>
+                            </div>
+                            <span class="tag prioridade-alta">Alta</span>
+                        </li>
+                        <li class="lista-item">
+                            <div>
+                                <a href="detalhes-demanda.html" class="lista-nome">Revisar permissões de acesso</a>
+                                <span class="lista-info">Vence em 14 dias · 20/12/2026</span>
+                            </div>
+                            <span class="tag prioridade-baixa">Baixa</span>
+                        </li>
+                    </ul>
+                </section>
+            </div>
+
+            <section class="card">
+                <header class="card-cabecalho">
+                    <h2>Últimas demandas</h2>
+                    <a href="listagem-demanda.html" class="link">Ver todas</a>
+                </header>
+
+                <ul class="lista">
+                    <li class="lista-item">
+                        <div>
+                            <a href="detalhes-demanda.html" class="lista-nome">Corrigir erro no login</a>
+                            <span class="lista-info">Defeito · Projeto 1 · Funcionário 1</span>
+                        </div>
+                        <span class="status status-andamento">Em andamento</span>
+                    </li>
+                    <li class="lista-item">
+                        <div>
+                            <a href="detalhes-demanda.html" class="lista-nome">Nova tela de cadastro</a>
+                            <span class="lista-info">Tarefa · Projeto 2 · Funcionário 2</span>
+                        </div>
+                        <span class="status status-concluida">Concluída</span>
+                    </li>
+                    <li class="lista-item">
+                        <div>
+                            <a href="detalhes-demanda.html" class="lista-nome">Ajustar relatório financeiro</a>
+                            <span class="lista-info">Melhoria · Projeto 1 · Funcionário 1</span>
+                        </div>
+                        <span class="status status-revisao">Em revisão</span>
+                    </li>
+                </ul>
+            </section>
+        </section>
+
+    </main>
+</body>
+</html>
