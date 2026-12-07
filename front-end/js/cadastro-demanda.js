@@ -61,13 +61,13 @@ form.addEventListener("submit", function(event) {
 
     // validação prioridade
     if (!prioridade) {
-        mostrarErro(erroTipo, "O tipo é obrigatório.");
+        mostrarErro(erroPrioridade, "O tipo é obrigatório.");
         formValido = false;
     }
 
     // validação projeto
     if (!projeto) {
-        mostrarErro(erroTipo, "O tipo é obrigatório.");
+        mostrarErro(erroProjeto, "O tipo é obrigatório.");
         formValido = false;
     }
 
