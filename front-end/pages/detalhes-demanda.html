@@ -32,10 +32,6 @@
                     </ul>
                 </nav>
             </div>
-
-            <footer class="lateral-rodape">
-                © 2026 Gerenciamento de Demandas
-            </footer>
         </aside>
 
         <section class="conteudo">
@@ -67,6 +63,44 @@
                             navegador Firefox. O resultado esperado é que o login funcione em todos
                             os navegadores suportados.
                         </p>
+                    </section>
+
+                                        <section class="card">
+                        <h2>Comentários <span class="contador-comentarios">(2)</span></h2>
+
+                        <ul class="comentarios">
+                            <li class="comentario">
+                                <span class="avatar">F1</span>
+                                <div class="comentario-conteudo">
+                                    <div class="comentario-topo">
+                                        <strong>Funcionário 1</strong>
+                                        <span class="comentario-data">05/12/2026 às 14:40</span>
+                                    </div>
+                                    <p>Consegui reproduzir o erro no Firefox. Parece ser o cookie de sessão que não está sendo salvo.</p>
+                                </div>
+                            </li>
+                            <li class="comentario">
+                                <span class="avatar">F2</span>
+                                <div class="comentario-conteudo">
+                                    <div class="comentario-topo">
+                                        <strong>Funcionário 2</strong>
+                                        <span class="comentario-data">03/12/2026 às 09:15</span>
+                                    </div>
+                                    <p>Atribuí para o Funcionário 1, que já mexeu na tela de login.</p>
+                                </div>
+                            </li>
+                        </ul>
+
+                        <form id="form-comentario" class="form-comentario" novalidate>
+                            <label for="comentario">Novo comentário</label>
+                            <textarea name="comentario" id="comentario" rows="3"
+                                      placeholder="Escreva um comentário sobre esta demanda"></textarea>
+                            <div id="erroComentario" class="oculto"></div>
+
+                            <div class="comentario-acoes">
+                                <button type="submit" class="botao botao-primario" id="btn-comentar">Comentar</button>
+                            </div>
+                        </form>
                     </section>
 
                     <section class="card">

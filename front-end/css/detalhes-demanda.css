@@ -85,11 +85,6 @@
     color: #fff;
 }
 
-.lateral-rodape {
-    font-size: 13px;
-    color: rgba(255, 255, 255, 0.5);
-}
-
 .conteudo {
     flex: 1;
     min-width: 0;
@@ -359,6 +354,124 @@
 .historico-data {
     font-size: 13px;
     color: var(--cor-texto-suave);
+}
+
+/* ===== Comentários ===== */
+
+.contador-comentarios {
+    font-weight: 500;
+    color: var(--cor-texto-suave);
+}
+
+.comentarios {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.comentario {
+    display: flex;
+    gap: 12px;
+}
+
+.avatar {
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+
+    background: #e0e7ff;
+    color: #3730a3;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.comentario-conteudo {
+    flex: 1;
+    min-width: 0;
+}
+
+.comentario-topo {
+    display: flex;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-size: 14px;
+}
+
+.comentario-data {
+    font-size: 13px;
+    color: var(--cor-texto-suave);
+}
+
+.comentario-conteudo p {
+    margin-top: 4px;
+    font-size: 14px;
+    line-height: 1.6;
+    color: var(--cor-texto);
+}
+
+.form-comentario {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+
+    margin-top: 24px;
+    padding-top: 20px;
+    border-top: 1px solid var(--borda);
+}
+
+.form-comentario label {
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--cor-texto);
+}
+
+.form-comentario textarea {
+    width: 100%;
+    min-height: 80px;
+    resize: vertical;
+
+    font-family: inherit;
+    font-size: 15px;
+    color: var(--cor-texto);
+
+    padding: 10px 12px;
+    border: 1px solid var(--cor-borda);
+    border-radius: var(--raio);
+    background: #fff;
+
+    transition: border-color 0.15s, box-shadow 0.15s;
+}
+
+.form-comentario textarea::placeholder {
+    color: #9ca3af;
+}
+
+.form-comentario textarea:focus {
+    outline: none;
+    border-color: var(--cor-foco);
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+#erroComentario {
+    background-color: #ff9999;
+    color: #7e0e0e;
+
+    border-radius: 6px;
+    border-left: 4px solid #b42a2a;
+
+    padding: 10px 16px;
+}
+
+.comentario-acoes {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 6px;
 }
 
 .oculto {
