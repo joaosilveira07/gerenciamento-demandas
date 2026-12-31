@@ -60,8 +60,12 @@ export function postComentarioDemanda(req:Request, res:Response){
         return res.status(400).json({mensagem: "O ID do usuário deve ser um número."})
     }
     
+    if (!texto) {
+        return res.status(400).json({mensagem: "O texto do comentário é obrigatório!"});
+    }
+
     if (!texto.trim()) {
-        return res.status(400).json({mensagem: "Não é possível fazer um comentário vazio."});
+        return res.status(400).json({mensagem: "O texto não pode ser vazio."});
     }
 
     const idComentario = comentarios.length + 1;
